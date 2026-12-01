@@ -1,269 +1,78 @@
 [
   {
-    "url": "https://compa.ro/angajare/stagii-de-practica",
-    "title": "Stagii de practica",
-    "company": "COMPA IT SRL",
+    "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-mentenanta-hemeius-bacau/99253797",
+    "title": "INGINER MENTENANTA Hemeius-Bacau",
+    "company": "VIMERCATI EAST EUROPE SRL",
     "location": [
-      "Sibiu",
+      "Bacău",
+      "Roman",
+      "Piatra-Neamț",
+      "Hemeiuș",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T13:09:20.058Z",
+    "date": "2026-11-30T18:23:14Z",
     "status": "scraped",
     "tags": [
-      "prelucrare CNC",
-      "matrițe și scule"
+      "Mentenanta",
+      "Automatizari"
     ],
     "matchPercentage": 90,
-    "reason": "Stagiu de practică la o companie cu procese exact din competențele mele: prelucrare CNC, matrițe și scule, deformări plastice și sudură."
+    "reason": "Inginer mentenanță potrivit pentru student/absolvent, cu responsabilități directe în mentenanță și automatizări industriale."
   },
   {
-    "url": "https://ferex.ro/jobs/inginer-productie-inginer-mecanic",
-    "title": "Inginer productie ( Inginer mecanic)",
-    "company": "FEREX PARTNER SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3455409",
+    "title": "PROGRAMATOR FABRICATIE/LANSATOR FABRICATIE",
+    "company": "LEVTECH CNC S.R.L.",
     "location": [
-      "Cluj-Napoca",
+      "Lueta",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.528Z",
+    "date": "2026-11-30T18:38:03.546Z",
     "status": "scraped",
     "tags": [
-      "desen tehnic",
-      "CNC"
+      "programare CNC",
+      "dispozitive prindere"
     ],
     "matchPercentage": 88,
-    "reason": "Inginer producție mecanică ce implică desen tehnic, documentație de fabricație și echipamente cu comandă numerică, cu training pentru integrare."
+    "reason": "Programare CAM/CNC, stabilirea strategiilor de așchiere și proiectarea dispozitivelor de prindere se potrivesc direct cu competențele."
   },
   {
-    "url": "https://www.electroglobal.ro/cariere/inginer-planificare-si-pregatire-fabricatie-tablouri-electrice",
-    "title": "Inginer Planificare și Pregătire Fabricație Tablouri Electrice",
-    "company": "ELECTROGLOBAL S.A.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.549Z",
-    "status": "scraped",
-    "tags": [
-      "Documentație fabricație",
-      "Planificare producție"
-    ],
-    "matchPercentage": 88,
-    "reason": "Pregătirea fabricației, documentația tehnică și desenele pentru operatori CNC folosesc direct competențele de inginerie a fabricației."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3455809",
-    "title": "PROIECTANT INGINER MECANIC",
-    "company": "EUROART SRL",
-    "location": [
-      "Craiova",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T07:37:12.922Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare CAD",
-      "modelare 3D"
-    ],
-    "matchPercentage": 85,
-    "reason": "Proiectant inginer mecanic, studii universitare și sub 3 ani experiență, domeniu direct în proiectarea de mașini și dispozitive."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166510",
-    "title": "INGINER PRELUCRARI METALURGICE",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
+    "title": "INGINER MECANIC",
     "company": "AEROSTAR SA",
     "location": [
       "BACAU",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T15:14:12.175Z",
+    "date": "2026-11-30T18:36:22.874Z",
     "status": "scraped",
     "tags": [
-      "aschiere",
-      "tehnologie"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer prelucrări metalurgice cu studii superioare și sub 3 ani experiență, potrivit direct cu prelucrarea mecanică și aschierea."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3413383",
-    "title": "INGINER PRODUCTIE",
-    "company": "PROD ALCAR S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.553Z",
-    "status": "scraped",
-    "tags": [
-      "productie",
-      "fabricatie"
-    ],
-    "matchPercentage": 85,
-    "reason": "Titlul de inginer productie si cerinta de sub 3 ani experienta corespund direct cu ingineria fabricatiei si managementul productiei industriale."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3356460",
-    "title": "INGINER PRODUCTIE",
-    "company": "HELIOS SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:56:43.082Z",
-    "status": "scraped",
-    "tags": [
-      "Management producție",
-      "Optimizare costuri"
-    ],
-    "matchPercentage": 85,
-    "reason": "Post de inginer producție cu sub 3 ani experiență, axat pe optimizarea proceselor și analiza rebuturilor."
-  },
-  {
-    "url": "https://meisterjob.ro/job/operator-cnc-strung-m-f-d-germania-2750-eur-net-168-ore-lucrate-cazare-platita-de-firma",
-    "title": "Operator CNC strung (m/f/d)",
-    "company": "MEISTERJOB.RO SRL",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.538Z",
-    "status": "scraped",
-    "tags": [
-      "CNC",
+      "constructii de masini",
       "control dimensional"
     ],
-    "matchPercentage": 80,
-    "reason": "Configurarea strungurilor, măsurarea pieselor și citirea schițelor tehnice folosesc direct CNC, strunjirea și controlul dimensional, fără cerințe de senioritate."
+    "matchPercentage": 85,
+    "reason": "Inginer mecanic in companie aerospatiala de fabricatie, sarcini tehnice de constructie si prelucrare, nivel sub 3 ani experienta."
   },
   {
-    "url": "https://meisterjob.ro/job/operator-cnc-masina-de-indoit-m-f-d-olanda",
-    "title": "Operator CNC mașină de îndoit (m/f/d)",
-    "company": "MEISTERJOB.RO SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166661",
+    "title": "OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA",
+    "company": "AEROSTAR SA",
     "location": [
-      "Brașov",
+      "BACAU",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.538Z",
+    "date": "2026-11-30T18:36:22.874Z",
     "status": "scraped",
     "tags": [
       "CNC",
-      "tolerante"
+      "Aschiere"
     ],
-    "matchPercentage": 75,
-    "reason": "Programarea și operarea presei de îndoit CNC folosesc direct comanda numerică, citirea desenelor, sculele și toleranțele, la nivel de operator, nu senior."
-  },
-  {
-    "url": "https://meisterjob.ro/job/operator-cnc-strung-m-f-d-olanda-650eur-net-luna",
-    "title": "Operator CNC strung (m/f/d)",
-    "company": "MEISTERJOB.RO SRL",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.538Z",
-    "status": "scraped",
-    "tags": [
-      "CNC",
-      "strunjire"
-    ],
-    "matchPercentage": 75,
-    "reason": "Pregătirea strungurilor CNC și selectarea programelor cu sisteme ONECNC/SIEMENS folosesc direct programarea CNC și strunjirea, fără cerințe de senioritate."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456438",
-    "title": "DESENATOR TEHNIC",
-    "company": "ARHIMAR SERV SRL",
-    "location": [
-      "Baia Mare",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T07:37:12.915Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare CAD",
-      "desene execuție"
-    ],
-    "matchPercentage": 75,
-    "reason": "Rol de desenator tehnic cu experiență sub 3 ani folosește direct proiectarea CAD și desenarea de execuție, deși domeniul companiei nu e precizat în anunț."
-  },
-  {
-    "url": "https://meisterjob.ro/job/operator-cnc-freza-m-f-d-austria-3100-eur-net-luna",
-    "title": "Operator CNC freză (m/f/d)",
-    "company": "MEISTERJOB.RO SRL",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.538Z",
-    "status": "scraped",
-    "tags": [
-      "CNC",
-      "dispozitive"
-    ],
-    "matchPercentage": 70,
-    "reason": "Optimizarea programelor CNC Siemens, citirea desenelor și îmbunătățirea dispozitivelor de prindere corespund competențelor de prelucrare prin aschiere, deși cere experiență pe post similar."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3431153",
-    "title": "TEHNICIAN MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE",
-    "company": "BRIO FRESH SRL",
-    "location": [
-      "Bistrița",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.559Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanță",
-      "fiabilitate"
-    ],
-    "matchPercentage": 70,
-    "reason": "Tehnician mentenanță echipamente industriale cu sub 3 ani experiență, folosește direct mentenanța și fiabilitatea."
-  },
-  {
-    "url": "https://psihoselect.ro/job-uri/production-engineering-coordinator",
-    "title": "PRODUCTION ENGINEERING COORDINATOR",
-    "company": "PSIHOSELECT CONTRIBUTORS SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.544Z",
-    "status": "scraped",
-    "tags": [
-      "inginerie fabricatie",
-      "management productie"
-    ],
-    "matchPercentage": 70,
-    "reason": "Coordonarea operațiunilor și a proceselor tehnice din producție corespunde ingineriei fabricației și managementului producției, la nivel de coordonator/mid."
-  },
-  {
-    "url": "https://hidroserv.ro/jobs/ssrh-curtea-de-arges-concurs-extern-1-post-inginer-serviciul-tehnic-productie-arges-10-12-2026",
-    "title": "SSRH Curtea de Arges – Concurs extern 1 post Inginer Serviciul Tehnic Productie Arges 10.12.2026",
-    "company": "HIDROSERV TOTAL SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.126Z",
-    "status": "scraped",
-    "tags": [
-      "fabricatie",
-      "documentatie"
-    ],
-    "matchPercentage": 65,
-    "reason": "Poziție de inginer în serviciul tehnic de producție, nivel adecvat, dar fără responsabilități detaliate care să confirme sarcinile inginerești."
+    "matchPercentage": 82,
+    "reason": "Operator CNC la mașini-unelte, rol direct relevant pentru prelucrare mecanică și comandă numerică."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3455806",
@@ -278,31 +87,13 @@
     "status": "scraped",
     "tags": [
       "CNC",
-      "aschiere"
+      "Aschiere"
     ],
-    "matchPercentage": 65,
-    "reason": "Operator pe mașini-unelte cu comandă numerică, domeniu înrudit cu prelucrarea prin așchiere și nivel entry-level sub 3 ani."
+    "matchPercentage": 82,
+    "reason": "Operator CNC la mașini-unelte, relevanță directă pentru prelucrare prin așchiere și comandă numerică."
   },
   {
-    "url": "https://meisterjob.ro/job/operator-cnc-masina-de-indoit-m-f-d-germania-2800-eur-net-168-ore-lucrate-cazare-platita-de-firma",
-    "title": "Operator CNC mașină de îndoit (m/f/d)",
-    "company": "MEISTERJOB.RO SRL",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.538Z",
-    "status": "scraped",
-    "tags": [
-      "CNC",
-      "deformare"
-    ],
-    "matchPercentage": 65,
-    "reason": "Operator CNC îndoire în Germania, cu experiență și germană, într-un domeniu direct legat de deformarea la rece și comanda numerică."
-  },
-  {
-    "url": "https://meisterjob.ro/job/operator-cnc-freza-m-f-d-germania-2800-eur-net-168-ore-lucrate-cazare-platita-de-firma",
+    "url": "https://meisterjob.ro/job/operator-cnc-freza-m-f-d-austria",
     "title": "Operator CNC freză (m/f/d)",
     "company": "MEISTERJOB.RO SRL",
     "location": [
@@ -310,82 +101,102 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.538Z",
+    "date": "2026-12-01T00:07:57.073Z",
     "status": "scraped",
     "tags": [
-      "CNC",
-      "frezare"
+      "programare CNC",
+      "prelucrare prin aschiere"
     ],
-    "matchPercentage": 65,
-    "reason": "Operator CNC freză în Germania, cu experiență și germană, având sarcini de prelucrare prin aschiere la nivel de operator."
+    "matchPercentage": 78,
+    "reason": "Operator CNC frezare cu programare autonoma Siemens, calibrare scule si control calitate, potrivire tehnica directa."
   },
   {
-    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/TIMISOARA-BM/Consilier-Tehnic-Utilaje-SH-Caterpillar-Timisoara_JR3331",
-    "title": "Consilier Tehnic Utilaje SH Caterpillar Timisoara",
-    "company": "IPSO SRL",
+    "url": "https://meisterjob.ro/job/operator-cnc-freza-m-f-d-olanda",
+    "title": "Operator CNC freză (m/f/d)",
+    "company": "MEISTERJOB.RO SRL",
     "location": [
-      "Timișoara",
+      "Brașov",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.901Z",
+    "date": "2026-12-01T00:07:57.073Z",
     "status": "scraped",
     "tags": [
-      "mentenanță",
-      "fiabilitate"
+      "programare CNC",
+      "prelucrare prin aschiere"
     ],
-    "matchPercentage": 65,
-    "reason": "Inspecția și mentenanța utilajelor folosesc fiabilitatea și analiza defectelor, dar rolul e axat pe flote de închiriere și suport pentru vânzări, nu pe fabricație."
+    "matchPercentage": 72,
+    "reason": "Operator CNC frezare Fanuc cu reglarea parametrilor, citirea desenelor si controlul calitatii, domeniu direct dar nivel de operare."
   },
   {
-    "url": "https://furnicaziliera.ro/locuri-de-munca/electrician-mentenanta-499",
-    "title": "ELECTRICIAN MENTENANTA",
-    "company": "FURNICA ZILIERA SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166510",
+    "title": "INGINER PRELUCRARI METALURGICE",
+    "company": "AEROSTAR SA",
+    "location": [
+      "BACAU",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:36:22.874Z",
+    "status": "scraped",
+    "tags": [
+      "prelucrari metalurgice",
+      "tehnologii fabricatie"
+    ],
+    "matchPercentage": 72,
+    "reason": "Inginer prelucrări metalurgice entry-level, relevant pentru tehnologiile de fabricație și prelucrarea materialelor studiate."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456910",
+    "title": "TEHNICIAN MENTENANTA ELECTROMECANICA – AUTOMATICA ECHIPAMENTE INDUSTRIALE",
+    "company": "L AUTO SRL",
+    "location": [
+      "Târgu Jiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.923Z",
+    "status": "scraped",
+    "tags": [
+      "Mentenanta",
+      "Automatizari"
+    ],
+    "matchPercentage": 68,
+    "reason": "Tehnician mentenanță electromecanică pe echipamente industriale, parțial relevant pentru mentenanță și automatizări."
+  },
+  {
+    "url": "https://meisterjob.ro/job/operator-cnc-masina-de-indoit-urma-m-f-d",
+    "title": "Operator CNC mașină de îndoit Durma (m/f/d)",
+    "company": "MEISTERJOB.RO SRL",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-01T00:07:57.073Z",
+    "status": "scraped",
+    "tags": [
+      "programare CNC",
+      "desene tehnice"
+    ],
+    "matchPercentage": 66,
+    "reason": "Operator CNC pentru indoire, foloseste citirea desenelor tehnice si controlul dimensional, dar nivel de operare nu de proiectare."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155250460-mecanic",
+    "title": "Mecanic",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.554Z",
+    "date": "2026-11-30T18:51:36.823Z",
     "status": "scraped",
     "tags": [
-      "Mentenanță",
-      "Automatizări"
+      "mentenanta",
+      "control dimensional"
     ],
-    "matchPercentage": 65,
-    "reason": "Mentenanța mașinilor și utilajelor cu 2 ani experiență folosește parțial competențele de mentenanță și automatizări."
-  },
-  {
-    "url": "https://furnicaziliera.ro/locuri-de-munca/electrician-automatizari-si-mecanic-mentenanta-utilaje-489",
-    "title": "ELECTRICIAN AUTOMATIZĂRI si MECANIC MENTENANTA UTILAJE",
-    "company": "FURNICA ZILIERA SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.554Z",
-    "status": "scraped",
-    "tags": [
-      "Mentenanță",
-      "Automatizări"
-    ],
-    "matchPercentage": 65,
-    "reason": "Mentenanța utilajelor și automatizările electrice cu minim 2 ani experiență se potrivesc parțial cu specialitatea."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/mecanic-intretinere-si-mentenanta-incubator-tartasesti-dambovita",
-    "title": "Mecanic intretinere si mentenanta incubator",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
-    "status": "scraped",
-    "tags": [
-      "Mentenanță",
-      "Fiabilitate"
-    ],
-    "matchPercentage": 65,
-    "reason": "Întreținerea preventivă, diagnosticarea defecțiunilor și propunerea de îmbunătățiri ale fiabilității folosesc direct competențe de mentenanță, iar experiența anterioară este doar un avantaj."
+    "matchPercentage": 62,
+    "reason": "Mecanic pentru repararea si intretinerea masinilor de productie, folosind control dimensional si mentenanta, nivel entry."
   }
 ]
