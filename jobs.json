@@ -8,104 +8,65 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:38:03.546Z",
+    "date": "2026-12-03T17:59:31.999Z",
     "status": "scraped",
     "tags": [
       "CAM",
       "CNC"
     ],
-    "matchPercentage": 93,
-    "reason": "Rolul implică direct programare CAM/CNC, tehnologii de prelucrare, dispozitive și optimizarea proceselor de fabricație."
+    "matchPercentage": 95,
+    "reason": "Programare CAM, tehnologii de prelucrare și optimizare CNC se potrivesc direct cu pregătirea ta."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3442079",
-    "title": "INGINER/SUBINGINER TEHNOLOG PRELUCRARI MECANICE",
-    "company": "NETVERS S.R.L.",
+    "url": "https://silverhand.ro/job/operator-reglor-cnc-strung-mazak-olanda-m-f-nb",
+    "title": "Operator/Reglor CNC strung Mazak (Olanda) (m / f / nb)",
+    "company": "SILVERHAND.RO SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.538Z",
+    "date": "2026-12-03T17:59:31.967Z",
     "status": "scraped",
     "tags": [
-      "Prelucrari mecanice",
-      "Proiectare tehnologica"
-    ],
-    "matchPercentage": 87,
-    "reason": "Poziție de inginer/subinginer tehnolog în prelucrări mecanice, direct aliniată cu tehnologii de fabricație și prelucrare."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
-    "title": "INGINER MECANIC",
-    "company": "AEROSTAR SA",
-    "location": [
-      "BACAU",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:29:15.555Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare mecanica",
-      "constructia masinilor"
+      "CNC",
+      "Strunjire"
     ],
     "matchPercentage": 85,
-    "reason": "Inginer mecanic în producție aerospațială, sub 3 ani experiență, potrivit domeniului și nivelului."
+    "reason": "Operator/reglor CNC strung Mazak cu programare și măsurători, foarte relevant pentru profilul tău."
   },
   {
-    "url": "https://www.deltainvest.ro/cariere/tehnolog-injectie-mase-plastice-in-cadrul-departamentului-tehnic-injectie",
-    "title": "Tehnolog Injectie Mase Plastice in cadrul Departamentului Tehnic Injectie",
-    "company": "DELTA INVEST SRL",
+    "url": "https://silverhand.ro/job/operator-cnc-strung-industria-auto-germania-m-f-nb",
+    "title": "Operator CNC strung – industria auto (Germania) (m / f / nb)",
+    "company": "SILVERHAND.RO SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T22:08:20.074Z",
+    "date": "2026-12-03T17:59:31.967Z",
     "status": "scraped",
     "tags": [
-      "Materiale polimerice",
-      "Optimizare tehnologii"
+      "CNC",
+      "Strunjire"
     ],
-    "matchPercentage": 76,
-    "reason": "Rol tehnologic în injecție mase plastice, relevant pentru procesare polimeri și optimizarea proceselor, cu experiență minimă la limită."
+    "matchPercentage": 85,
+    "reason": "Operare strung CNC în industria auto, cu reglaje și verificări dimensionale, potrivit competențelor tale."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3442073",
-    "title": "TEHNICIAN PRELUCRARI MECANICE",
-    "company": "NETVERS S.R.L.",
+    "url": "https://www.electroglobal.ro/cariere/inginer-planificare-si-pregatire-fabricatie-tablouri-electrice",
+    "title": "Inginer Planificare și Pregătire Fabricație Tablouri Electrice",
+    "company": "ELECTROGLOBAL S.A.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.538Z",
+    "date": "2026-12-03T17:59:31.867Z",
     "status": "scraped",
     "tags": [
-      "Prelucrari mecanice",
-      "Documentatie fabricatie"
+      "Documentație fabricație",
+      "Desene execuție"
     ],
-    "matchPercentage": 74,
-    "reason": "Rol de tehnician în prelucrări mecanice, relevant pentru domeniul de fabricație, deși mai puțin orientat spre proiectare inginerească."
-  },
-  {
-    "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-mentenanta-hemeius-bacau/99253797",
-    "title": "INGINER MENTENANTA Hemeius-Bacau",
-    "company": "VIMERCATI EAST EUROPE SRL",
-    "location": [
-      "Bacău",
-      "Roman",
-      "Piatra-Neamț",
-      "Hemeiuș",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:14:14Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanta",
-      "mecanica"
-    ],
-    "matchPercentage": 68,
-    "reason": "Inginer de mentenanta pentru student tehnic, foloseste desen tehnic, mecanica si automatizari la intretinerea utilajelor."
+    "matchPercentage": 85,
+    "reason": "Sarcinile folosesc direct pregătirea fabricației, documentația tehnică și desenele pentru operatori CNC, la nivel de inginer junior/mid."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3455806",
@@ -116,31 +77,137 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.922Z",
+    "date": "2026-12-03T17:59:31.954Z",
     "status": "scraped",
     "tags": [
       "programare CNC",
-      "prelucrare mecanica"
+      "prelucrare prin așchiere"
     ],
-    "matchPercentage": 64,
-    "reason": "Operator CNC entry-level care aplica direct prelucrarea mecanica si comanda numerica."
+    "matchPercentage": 85,
+    "reason": "Operator CNC cu experiență sub 3 ani, folosește direct programarea CNC și prelucrarea prin așchiere."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166510",
-    "title": "INGINER PRELUCRARI METALURGICE",
-    "company": "AEROSTAR SA",
+    "url": "https://meisterjob.ro/job/operator-cnc-freza-m-f-d-austria",
+    "title": "Operator CNC freză (m/f/d)",
+    "company": "MEISTERJOB.RO SRL",
     "location": [
-      "BACAU",
+      "Brașov",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T01:29:15.555Z",
+    "date": "2026-12-03T17:59:32.007Z",
     "status": "scraped",
     "tags": [
-      "Procese fabricatie",
-      "Optimizare tehnologii"
+      "CNC",
+      "Frezare"
     ],
-    "matchPercentage": 62,
-    "reason": "Poziție de inginer în prelucrări metalurgice, parțial relevantă pentru procese de fabricație, dar nu acoperă nucleul competențelor tale."
+    "matchPercentage": 82,
+    "reason": "Rol de operator CNC freză cu programare și control calitate, aliniat direct competențelor tale."
+  },
+  {
+    "url": "https://meisterjob.ro/job/operator-cnc-freza-m-f-d-olanda",
+    "title": "Operator CNC freză (m/f/d)",
+    "company": "MEISTERJOB.RO SRL",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.006Z",
+    "status": "scraped",
+    "tags": [
+      "CNC",
+      "Frezare"
+    ],
+    "matchPercentage": 82,
+    "reason": "Operare și reglare CNC freză Fanuc cu interpretare desene tehnice, potrivit profilului tău."
+  },
+  {
+    "url": "https://meisterjob.ro/job/operator-cnc-masina-de-indoit-urma-m-f-d",
+    "title": "Operator CNC mașină de îndoit Durma (m/f/d)",
+    "company": "MEISTERJOB.RO SRL",
+    "location": [
+      "Brașov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.005Z",
+    "status": "scraped",
+    "tags": [
+      "Deformare plastica",
+      "Control dimensional"
+    ],
+    "matchPercentage": 72,
+    "reason": "Operare CNC de îndoit implică prelucrare și control dimensional, parțial relevant pentru competențele tale."
+  },
+  {
+    "url": "https://hidroserv.ro/jobs/ssrh-curtea-de-arges-concurs-extern-1-post-inginer-serviciul-tehnic-productie-arges-10-12-2026",
+    "title": "SSRH Curtea de Arges – Concurs extern 1 post Inginer Serviciul Tehnic Productie Arges 10.12.2026",
+    "company": "HIDROSERV SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.001Z",
+    "status": "scraped",
+    "tags": [
+      "ingineria fabricatiei",
+      "productie industriala"
+    ],
+    "matchPercentage": 70,
+    "reason": "Post de inginer in serviciul tehnic productie, relevant pentru productia industriala si fara cerinta de experienta indicata."
+  },
+  {
+    "url": "https://psihoselect.ro/job-uri/production-engineering-coordinator",
+    "title": "PRODUCTION ENGINEERING COORDINATOR",
+    "company": "PSIHOSELECT CONTRIBUTORS SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.041Z",
+    "status": "scraped",
+    "tags": [
+      "managementul producției",
+      "ingineria fabricației"
+    ],
+    "matchPercentage": 70,
+    "reason": "Coordonator inginerie producție - atribuții de operare tehnică și coordonare a proceselor de fabricație, în domeniul managementului producției."
+  },
+  {
+    "url": "https://www.deltainvest.ro/cariere/reglor-injectie-mase-plastice-sau-reglor-junior-ajutor-reglor-in-cadrul-departamentului-tehnic-injectie",
+    "title": "Reglor Injectie Mase Plastice sau reglor junior/ajutor reglor in cadrul Departamentului Tehnic Injectie",
+    "company": "DELTA INVEST SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.840Z",
+    "status": "scraped",
+    "tags": [
+      "procesare polimeri",
+      "mentenanta"
+    ],
+    "matchPercentage": 65,
+    "reason": "Reglajul mașinilor și matritelor de injectie folosește procesarea polimerilor și mentenanța, la nivel junior."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456910",
+    "title": "TEHNICIAN MENTENANTA ELECTROMECANICA – AUTOMATICA ECHIPAMENTE INDUSTRIALE",
+    "company": "L AUTO SRL",
+    "location": [
+      "Târgu Jiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.958Z",
+    "status": "scraped",
+    "tags": [
+      "mentenanță",
+      "automatizări"
+    ],
+    "matchPercentage": 65,
+    "reason": "Tehnician mentenanță electromecanică și automatizări pentru echipamente industriale, relevant parțial și cu experiență sub 3 ani."
   }
 ]
