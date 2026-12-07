@@ -1,59 +1,5 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
-    "title": "INGINER MECANIC",
-    "company": "AEROSTAR SA",
-    "location": [
-      "BACAU",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:17:59.107Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare tehnica",
-      "prelucrare mecanica"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer mecanic entry-level (sub 3 ani) în fabricație aerospațială, potrivire directă cu proiectarea și prelucrarea mecanică."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446888",
-    "title": "OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA",
-    "company": "WORK FORCE SERVICE S.R.L.",
-    "location": [
-      "BUCURESTI SECTORUL 2",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:15:14Z",
-    "status": "scraped",
-    "tags": [
-      "programare CNC",
-      "masini-unelte"
-    ],
-    "matchPercentage": 78,
-    "reason": "Operator la mașini-unelte CNC, folosește direct competențele de programare CNC și mașini-unelte, nivel entry fără experiență."
-  },
-  {
-    "url": "https://www.9to5.ro/loc-de-munca/operator-la-masini-unelte-cu-comanda-numerica-31/",
-    "title": "Operator La Masini-Unelte Cu Comanda Numerica",
-    "company": "GLEMSY ART SRL",
-    "location": [
-      "Galați",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-04T16:07:49Z",
-    "status": "scraped",
-    "tags": [
-      "programare CNC",
-      "prelucrare mecanica"
-    ],
-    "matchPercentage": 74,
-    "reason": "Operator mașini-unelte CNC, aplică direct competențele de comandă numerică și prelucrare, nivel entry."
-  },
-  {
     "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-mentenanta-hemeius-bacau/99289168",
     "title": "INGINER MENTENANTA Hemeius-Bacau",
     "company": "VIMERCATI EAST EUROPE SRL",
@@ -65,84 +11,67 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:13:39Z",
+    "date": "2026-12-06T15:15:27Z",
     "status": "scraped",
     "tags": [
-      "mentenanta",
-      "masini-unelte"
+      "Mentenanta",
+      "Fiabilitate"
     ],
-    "matchPercentage": 72,
-    "reason": "Inginer mentenanță pentru profil tehnic mecanic/mechatronic, cu activități de întreținere și reparare utilaje, potrivit pentru student."
+    "matchPercentage": 82,
+    "reason": "Post de inginer mentenanță în mediu industrial, potrivit pentru student tehnic și aliniat cu mentenanța utilajelor și fiabilitatea proceselor de producție."
   },
   {
-    "url": "https://turbomecanica.ro/job/controlor-calitate-montaj-incercari/",
-    "title": "Controlor calitate montaj - incercari",
-    "company": "TURBOMECANICA SA",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166661",
+    "title": "OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA",
+    "company": "AEROSTAR SA",
     "location": [
-      "Bucuresti",
+      "BACAU",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T14:54:03.376Z",
+    "date": "2026-12-06T15:21:49.122Z",
     "status": "scraped",
     "tags": [
-      "control dimensional",
-      "managementul calitatii"
+      "Programare CNC",
+      "Prelucrare mecanică"
     ],
-    "matchPercentage": 72,
-    "reason": "Controlor calitate montaj și încercări, folosește competențele de control dimensional și echipamente de măsurare în fabricație mecanică."
+    "matchPercentage": 75,
+    "reason": "Operator CNC la mașini-unelte în producție aeronautică; folosește direct CNC și prelucrări mecanice, cu experiență sub 3 ani."
   },
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/controlor-calitate_ploiesti_5516/",
-    "title": "controlor calitate",
-    "company": "RANDSTAD ROMANIA SRL",
+    "url": "https://www.valrom.ro/joburi/operator-cnc/",
+    "title": "Operator CNC",
+    "company": "VALROM INDUSTRIE SRL",
     "location": [
-      "Ploiești",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:11:39.255Z",
+    "date": "2026-12-06T15:27:23.684Z",
     "status": "scraped",
     "tags": [
-      "control dimensional",
-      "managementul calitatii"
+      "Programare CNC",
+      "Prelucrare mecanică"
+    ],
+    "matchPercentage": 72,
+    "reason": "Operator CNC în prelucrări mecanice, cu utilizare directă de CNC, strunjire/frezare și desen tehnic; nivel acceptabil."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446888",
+    "title": "OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA",
+    "company": "WORK FORCE SERVICE S.R.L.",
+    "location": [
+      "BUCURESTI SECTORUL 2",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:16:37Z",
+    "status": "scraped",
+    "tags": [
+      "Programare CNC",
+      "Prelucrare mecanică"
     ],
     "matchPercentage": 70,
-    "reason": "Controlor calitate în producție, aplică competențele de control dimensional și management al calității, nivel entry."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155250460-mecanic",
-    "title": "Mecanic",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanta",
-      "control dimensional"
-    ],
-    "matchPercentage": 62,
-    "reason": "Mecanic de mentenanță în producție; folosește parțial competențele de mentenanță și control dimensional, la nivel entry."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/qjslVELwJw",
-    "title": "Inginer Calitate Instalatii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:21:22Z",
-    "status": "scraped",
-    "tags": [
-      "managementul calitatii",
-      "standardizare"
-    ],
-    "matchPercentage": 62,
-    "reason": "Inginer calitate pentru instalații MEP, folosește parțial competențele de management al calității și standardizare."
+    "reason": "Operator CNC entry-level; implică comandă numerică și lucru pe mașini-unelte, potrivit competențelor tehnice de bază."
   }
 ]
