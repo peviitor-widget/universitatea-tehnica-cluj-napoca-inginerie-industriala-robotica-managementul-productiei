@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.valrom.ro/joburi/operator-cnc/",
-    "title": "Operator CNC",
-    "company": "VALROM INDUSTRIE SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:52:37.440Z",
-    "status": "scraped",
-    "tags": [
-      "programare CNC",
-      "prelucrare prin așchiere"
-    ],
-    "matchPercentage": 85,
-    "reason": "Operator CNC cu programare, reglaj și execuție după desen tehnic, potrivire directă cu prelucrarea prin așchiere."
-  },
-  {
     "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-mentenanta-hemeius-bacau/99289168",
     "title": "INGINER MENTENANTA Hemeius-Bacau",
     "company": "VIMERCATI EAST EUROPE SRL",
@@ -29,50 +11,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:28:30Z",
+    "date": "2026-12-08T17:40:18Z",
     "status": "scraped",
     "tags": [
       "mentenanta",
       "automatizari"
     ],
-    "matchPercentage": 75,
-    "reason": "Post de inginer mentenanță pentru studenți tehnici, cu activitate pe echipamente industriale și automatizări."
+    "matchPercentage": 80,
+    "reason": "Poziție de inginer mentenanță în producție industrială, potrivită pentru student tehnic, cu sarcini de mentenanță, mecanică și automatizări."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166510",
-    "title": "INGINER PRELUCRARI METALURGICE",
-    "company": "AEROSTAR SA",
+    "url": "https://www.valrom.ro/joburi/operator-cnc/",
+    "title": "Operator CNC",
+    "company": "VALROM INDUSTRIE SRL",
     "location": [
-      "BACAU",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:41:41.379Z",
+    "date": "2026-12-08T17:56:27.163Z",
     "status": "scraped",
     "tags": [
-      "prelucrare materiale",
-      "tehnologii fabricatie"
-    ],
-    "matchPercentage": 65,
-    "reason": "Inginer prelucrari metalurgice la nivel entry (<3 ani), apropiat de tehnologiile de prelucrare/deformare a materialelor."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3446888",
-    "title": "OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA",
-    "company": "WORK FORCE SERVICE S.R.L.",
-    "location": [
-      "BUCURESTI SECTORUL 2",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:31:51Z",
-    "status": "scraped",
-    "tags": [
-      "comanda numerica",
+      "programare CNC",
       "prelucrare mecanica"
     ],
-    "matchPercentage": 65,
-    "reason": "Operator CNC entry-level, cu activitate directă de prelucrare mecanică și comandă numerică."
+    "matchPercentage": 75,
+    "reason": "Operator CNC cu programare, reglaj parametri și citire desene tehnice, direct pe prelucrări mecanice."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3166661",
@@ -83,14 +47,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:21:49.122Z",
+    "date": "2026-12-08T17:48:15.094Z",
     "status": "scraped",
     "tags": [
       "comanda numerica",
       "prelucrare mecanica"
     ],
-    "matchPercentage": 65,
-    "reason": "Operator CNC entry-level, potrivire directă pe comanda numerică și prelucrare mecanică."
+    "matchPercentage": 72,
+    "reason": "Operator la mașini-unelte cu comandă numerică, direct pe tehnologii de prelucrare și CNC."
   },
   {
     "url": "https://turbomecanica.ro/job/controlor-calitate-montaj-incercari/",
@@ -101,48 +65,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T17:53:04.953Z",
+    "date": "2026-12-08T17:26:56.284Z",
     "status": "scraped",
     "tags": [
       "control dimensional",
       "managementul calitatii"
     ],
     "matchPercentage": 63,
-    "reason": "Control al calitatii la montaj/incercari in fabricatia mecanica, folosind control dimensional si managementul calitatii la nivel entry."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155250460-mecanic",
-    "title": "Mecanic",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanta",
-      "masini-unelte"
-    ],
-    "matchPercentage": 60,
-    "reason": "Repararea și întreținerea mașinilor din liniile de fabricație valorifică parțial competențe de mentenanță mecanică și control dimensional, la nivel entry."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3452688",
-    "title": "OPERATOR LA MASINI-UNELTE SEMIAUTOMATE SI AUTOMATE",
-    "company": "HENDRICKSON ROMANIA SRL",
-    "location": [
-      "Sibiu",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T17:38:00Z",
-    "status": "scraped",
-    "tags": [
-      "masini-unelte",
-      "prelucrare mecanica"
-    ],
-    "matchPercentage": 60,
-    "reason": "Operator la mașini-unelte semiautomate/automate, nivel entry și domeniu parțial de prelucrare mecanică."
+    "reason": "Controlor calitate montaj si incercari in fabricatia de turbine, folosind echipamente de masurare si control dimensional."
   }
 ]
